@@ -1,0 +1,544 @@
+/* bootstrap extension */
+:where(.tourney-spa-root,.tourney-bs) .btn-xs,:where(.tourney-spa-root,.tourney-bs) .btn-group-xs > .btn{
+  padding: 0.15rem 0.25rem;
+  font-size: 0.6rem;
+  line-height: 1.5;
+  border-radius: 0.2rem;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .btn-xxs,:where(.tourney-spa-root,.tourney-bs) .btn-group-xxs > .btn{
+  padding: 0.1rem 0.1rem;
+  font-size: 0.5rem;
+  line-height: 1.2;
+  border-radius: 0.1rem;
+}
+
+
+/* Navbar height reduction */
+:where(.tourney-spa-root,.tourney-bs) .navbar{
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .navbar-brand{
+    padding-top: 0.15rem !important;
+    padding-bottom: 0.15rem !important;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .navbar-nav .nav-link{
+    padding-top: 0.4rem !important;
+    padding-bottom: 0.4rem !important;
+}
+
+/* Multi-level dropdown menus */
+:where(.tourney-spa-root,.tourney-bs) .dropdown-submenu{
+    position: relative;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .dropdown-submenu .dropdown-menu{
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .dropdown-submenu:hover > .dropdown-menu{
+    display: block;
+}
+
+/* Untermenüs */
+:where(.tourney-spa-root,.tourney-bs) .submenu1{
+  padding-left: 15px;
+}
+
+
+/* Hauptinhalt Styling (nur in der App, Theme-Klassen bleiben unberührt) */
+.tourney-spa-root .content{
+  flex-grow: 1;
+  padding: 20px;
+}
+
+/* Referee Stylesheet */
+:where(.tourney-spa-root,.tourney-bs) td.schiriCM{
+  text-align: center; 
+  vertical-align: middle;
+}
+
+:where(.tourney-spa-root,.tourney-bs) td.boto{
+  border-top:1pt solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) tr.schiri{
+  height:34px;
+  border-right:1pt solid black;
+  border-left:1pt solid black;
+  margin-left:5px;
+  margin-right:5px;
+  padding-left:10px;
+}
+
+:where(.tourney-spa-root,.tourney-bs) tr.bobo{
+  border-bottom:1pt solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) tr.bobodouble{
+  border-bottom:1pt solid black;
+  border-style:solid double ;
+}
+
+:where(.tourney-spa-root,.tourney-bs) tr.bole{
+  border-left:1pt solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) td.bole{
+  border-left:1pt solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) td.bori{
+  border-right:1pt solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) td.bobo{
+  border-bottom:1pt solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) td.boto{
+  border-top:1pt solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .refereeGrid{
+  display: grid; 
+  grid-template-rows: repeat(18, 34px);
+  grid-template-columns: repeat(10, 42px);
+  gap: 0px;
+  height: 100%;
+  border: 1px solid black;
+  box-sizing: border-box;
+  background-color: white;
+  color: black;
+  width: 420px;
+  height: 612px;
+}
+ 
+:where(.tourney-spa-root,.tourney-bs) .RefereeTrnyName{
+  grid-row-start: 1; grid-column-start: 1;
+  grid-row-end:   2; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black; border-right: 1px solid black; border-top: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeCompName{
+  grid-row-start: 2; grid-column-start: 1;
+  grid-row-end:   3; grid-column-end: 11; 
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black; border-right: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeCompInfo1{
+  grid-row-start: 3; grid-column-start: 1;
+  grid-row-end:   4; grid-column-end: 6; 
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeCompInfo2{
+  grid-row-start: 3; grid-column-start: 6;
+  grid-row-end:   4; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;
+  border-right: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeTableInfo1{
+  grid-row-start: 4; grid-column-start: 9;
+  grid-row-end:   5; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeTableInfo2{
+  grid-row-start: 5; grid-column-start: 9;
+  grid-row-end:   6; grid-column-end: 11;
+  line-height: 0.6em; color:gainsboro;
+  display: flex; align-items: center; justify-content: center;
+  border-right: 1px solid black; border-left: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeGameNo{
+  grid-row-start: 4; grid-column-start: 6;
+  grid-row-end:   5; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;       
+  border: 1px solid black;    
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelGameNo{
+  grid-row-start: 4; grid-column-start: 1;
+  grid-row-end:   5; grid-column-end: 6;
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeDateTime{
+  grid-row-start: 5; grid-column-start: 1;
+  grid-row-end:   6; grid-column-end: 9;
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeQRCode{
+  grid-row-start: 6; grid-column-start: 1;
+  grid-row-end:   8; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1{
+  grid-row-start: 6; grid-column-start: 3;
+  grid-row-end:   8; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2{
+  grid-row-start: 6; grid-column-start: 7;
+  grid-row-end:   8; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-right: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet{
+  grid-row-start: 9; grid-column-start: 1;
+  grid-row-end:  10; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet0{
+  grid-row-start: 8; grid-column-start: 1;
+  grid-row-end:   8; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeClub1{
+  grid-row-start: 8; grid-column-start: 3;
+  grid-row-end:  10; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-left: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeClub2{
+  grid-row-start: 8; grid-column-start: 7;
+  grid-row-end:  10; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;
+  border-right: 1px solid black; border-left: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet1{
+  grid-row-start: 10; grid-column-start: 1;
+  grid-row-end:   11; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Set1{
+  grid-row-start: 10; grid-column-start: 3;
+  grid-row-end:   11; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Set1{
+  grid-row-start: 10; grid-column-start: 7;
+  grid-row-end:   11; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet2{
+  grid-row-start: 11; grid-column-start: 1;
+  grid-row-end:   12; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Set2{
+  grid-row-start: 11; grid-column-start: 3;
+  grid-row-end:   12; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;    
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Set2{
+  grid-row-start: 11; grid-column-start: 7;
+  grid-row-end:   12; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-right: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet3{
+  grid-row-start: 12; grid-column-start: 1;
+  grid-row-end:   13; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black; border-left: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Set3{
+  grid-row-start: 12; grid-column-start: 3;
+  grid-row-end:   13; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;    
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Set3{
+  grid-row-start: 12; grid-column-start: 7;
+  grid-row-end:   13; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black; border-left: 1px solid black; border-right: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet4{
+  grid-row-start: 13; grid-column-start: 1;
+  grid-row-end:   14; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Set4{
+  grid-row-start: 13; grid-column-start: 3;
+  grid-row-end: 14;  grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;    
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Set4{
+  grid-row-start: 13; grid-column-start: 7;
+  grid-row-end:   14; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet5{
+  grid-row-start: 14; grid-column-start: 1;
+  grid-row-end:   15; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Set5{
+  grid-row-start: 14; grid-column-start: 3;
+  grid-row-end:   15; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;    
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Set5{
+  grid-row-start: 14; grid-column-start: 7;
+  grid-row-end:   15; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet6{
+  grid-row-start: 15; grid-column-start: 1;
+  grid-row-end:   16; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Set6{
+  grid-row-start: 15; grid-column-start: 3;
+  grid-row-end:   16; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black;    
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Set6{
+  grid-row-start: 15; grid-column-start: 7;
+  grid-row-end:   16; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black;
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSet7{
+  grid-row-start: 16; grid-column-start: 1;
+  grid-row-end:   17; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Set7{
+  grid-row-start: 16; grid-column-start: 3;
+  grid-row-end:   17; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black;    
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Set7{
+  grid-row-start: 16; grid-column-start: 7;
+  grid-row-end:   17; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelSets{
+  grid-row-start: 17; grid-column-start: 1;
+  grid-row-end:   18; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Sets{
+  grid-row-start: 17; grid-column-start: 3;
+  grid-row-end:   18; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Sets{
+  grid-row-start: 17; grid-column-start: 7;
+  grid-row-end:   18; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black;  
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereeLabelWinner{
+  grid-row-start: 18; grid-column-start: 1;
+  grid-row-end:   19; grid-column-end: 3;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black; 
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer1Winner{
+  grid-row-start: 18; grid-column-start: 3;
+  grid-row-end:   19; grid-column-end: 7;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black;   
+}
+
+:where(.tourney-spa-root,.tourney-bs) .RefereePlayer2Winner{
+  grid-row-start: 18; grid-column-start: 7;
+  grid-row-end:   19; grid-column-end: 11;
+  display: flex; align-items: center; justify-content: center;       
+  border-top: 1px solid black;  border-right: 1px solid black; border-left: 1px solid black; border-bottom: 1px solid black;   
+}
+
+@keyframes referee-blink {
+  0% { background-color: #dc3545; color: white; border-color: #dc3545; }
+  50% { background-color: transparent; color: #dc3545; border-color: #dc3545; }
+  100% { background-color: #dc3545; color: white; border-color: #dc3545; }
+}
+
+:where(.tourney-spa-root,.tourney-bs) .blink-btn-red{
+  animation: referee-blink 1.5s infinite !important;
+}
+/* MainView (Startseite) */
+/* Footer folgt direkt dem Inhalt, statt am unteren Fensterrand zu kleben */
+:where(.tourney-spa-root,.tourney-bs) #Main_ContentId:has(> .main-multi-landing){ flex-grow: 0 !important; }
+:where(.tourney-spa-root,.tourney-bs) #Main_AppWrapper:has(.main-multi-landing) .footer{ margin-top: 0 !important; }
+
+/* Farben der vier Karten: Icon und Button; Textfarbe nach Kontrast */
+:where(.tourney-spa-root,.tourney-bs) .mv-demo{ background-color: #E6CA83; color: #212529; }
+:where(.tourney-spa-root,.tourney-bs) .mv-tourney{ background-color: #4A607A; color: #fff; }
+:where(.tourney-spa-root,.tourney-bs) .mv-quick{ background-color: #A3B8CC; color: #212529; }
+:where(.tourney-spa-root,.tourney-bs) .mv-search{ background-color: #8A9A86; color: #212529; }
+:where(.tourney-spa-root,.tourney-bs) .btn-mv-demo{ --bs-btn-bg: #E6CA83; --bs-btn-border-color: #E6CA83; --bs-btn-color: #212529; --bs-btn-hover-bg: #D9BA6A; --bs-btn-hover-border-color: #D9BA6A; --bs-btn-hover-color: #212529; --bs-btn-active-bg: #CFAF5C; --bs-btn-active-border-color: #CFAF5C; --bs-btn-active-color: #212529; }
+:where(.tourney-spa-root,.tourney-bs) .btn-mv-tourney{ --bs-btn-bg: #4A607A; --bs-btn-border-color: #4A607A; --bs-btn-color: #fff; --bs-btn-hover-bg: #3E5167; --bs-btn-hover-border-color: #3E5167; --bs-btn-hover-color: #fff; --bs-btn-active-bg: #364759; --bs-btn-active-border-color: #364759; --bs-btn-active-color: #fff; }
+:where(.tourney-spa-root,.tourney-bs) .btn-mv-quick{ --bs-btn-bg: #A3B8CC; --bs-btn-border-color: #A3B8CC; --bs-btn-color: #212529; --bs-btn-hover-bg: #8FA7BE; --bs-btn-hover-border-color: #8FA7BE; --bs-btn-hover-color: #212529; --bs-btn-active-bg: #8299B2; --bs-btn-active-border-color: #8299B2; --bs-btn-active-color: #212529; }
+:where(.tourney-spa-root,.tourney-bs) .btn-mv-search{ --bs-btn-bg: #8A9A86; --bs-btn-border-color: #8A9A86; --bs-btn-color: #212529; --bs-btn-hover-bg: #788975; --bs-btn-hover-border-color: #788975; --bs-btn-hover-color: #212529; --bs-btn-active-bg: #6D7D6A; --bs-btn-active-border-color: #6D7D6A; --bs-btn-active-color: #212529; }
+
+/* Inaktive Menüeinträge (z. B. "Meine Turniere"): helleres Grau für Text und Symbol */
+:where(.tourney-spa-root,.tourney-bs) .dropdown-item.disabled,:where(.tourney-spa-root,.tourney-bs) .dropdown-item.disabled i{
+  color: #b5bcc3 !important;
+}
+
+/* Card-Header und Buttons im Stil der Hero-Section der Startseite (#336699) */
+:where(.tourney-spa-root,.tourney-bs) .card-hero{
+  border-color: #336699 !important;
+}
+:where(.tourney-spa-root,.tourney-bs) .card-header-hero{
+  background: linear-gradient(135deg, #336699 0%, #4d82b8 100%);
+  color: #fff;
+  border-bottom: none;
+}
+:where(.tourney-spa-root,.tourney-bs) .btn-hero{
+  color: #fff;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+}
+:where(.tourney-spa-root,.tourney-bs) .btn-hero:hover,:where(.tourney-spa-root,.tourney-bs) .btn-hero:focus{
+  color: #336699;
+  background-color: #fff;
+  border-color: #fff;
+}
+:where(.tourney-spa-root,.tourney-bs) .btn-hero-solid{
+  color: #336699;
+  background-color: #fff;
+  border: 1px solid #fff;
+  font-weight: 600;
+}
+:where(.tourney-spa-root,.tourney-bs) .btn-hero-solid:hover,:where(.tourney-spa-root,.tourney-bs) .btn-hero-solid:focus{
+  color: #fff;
+  background-color: #264d73;
+  border-color: #fff;
+}
+:where(.tourney-spa-root,.tourney-bs) .btn-hero-danger:hover,:where(.tourney-spa-root,.tourney-bs) .btn-hero-danger:focus{
+  color: #fff;
+  background-color: #c0392b;
+  border-color: #c0392b;
+}
+:where(.tourney-spa-root,.tourney-bs) .btn-hero:disabled,:where(.tourney-spa-root,.tourney-bs) .btn-hero-solid:disabled{
+  color: rgba(255, 255, 255, 0.55);
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Farben der Startseiten-Buttons "Ganzes Turnier" (#4A607A) und "Wettbewerb starten" (#A3B8CC) für Turnier bzw. Wettbewerb */
+:where(.tourney-spa-root,.tourney-bs) .text-mv-tourney{ color: #4A607A !important; }
+:where(.tourney-spa-root,.tourney-bs) .btn-outline-mv-tourney{ --bs-btn-color: #4A607A; --bs-btn-border-color: #4A607A; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #4A607A; --bs-btn-hover-border-color: #4A607A; --bs-btn-active-color: #fff; --bs-btn-active-bg: #3E5167; --bs-btn-active-border-color: #3E5167; }
+:where(.tourney-spa-root,.tourney-bs) .badge-mv-quick{ background-color: #A3B8CC !important; color: #212529 !important; }
+/* Breadcrumb-Platzhalter ("Selektiere Wettbewerb/Abschnitt"): beim Hovern lesbar */
+:where(.tourney-spa-root,.tourney-bs) .ctx-placeholder:hover,:where(.tourney-spa-root,.tourney-bs) .ctx-placeholder:focus,:where(.tourney-spa-root,.tourney-bs) .ctx-placeholder.show{ color: #212529 !important; }
+
+/* Löschen-Buttons in "red3" (#CD0000) */
+:where(.tourney-spa-root,.tourney-bs) .btn-outline-red3{ --bs-btn-color: #CD0000; --bs-btn-border-color: #CD0000; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #CD0000; --bs-btn-hover-border-color: #CD0000; --bs-btn-active-color: #fff; --bs-btn-active-bg: #a30000; --bs-btn-active-border-color: #a30000; --bs-btn-disabled-color: #CD0000; --bs-btn-disabled-border-color: #CD0000; }
+
+/* Wettbewerb in "PaleGreen4" (#548B54): Card-Header CompetitionInfo, "Wettbewerb hinzufügen", Breadcrumb-Symbol */
+:where(.tourney-spa-root,.tourney-bs) .card-palegreen4{ border-color: #548B54 !important; }
+:where(.tourney-spa-root,.tourney-bs) .card-header-palegreen4{ background-color: #548B54 !important; color: #fff; }
+:where(.tourney-spa-root,.tourney-bs) .btn-palegreen4{ --bs-btn-color: #fff; --bs-btn-bg: #548B54; --bs-btn-border-color: #548B54; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #477647; --bs-btn-hover-border-color: #477647; --bs-btn-active-color: #fff; --bs-btn-active-bg: #3d653d; --bs-btn-active-border-color: #3d653d; --bs-btn-disabled-color: #fff; --bs-btn-disabled-bg: #548B54; --bs-btn-disabled-border-color: #548B54; }
+:where(.tourney-spa-root,.tourney-bs) .badge-palegreen4{ background-color: #548B54 !important; color: #fff !important; }
+
+/* Wettbewerbsabschnitt in "LightGoldenrod" (#EEDD82, dunkle Schrift): Card-Header CompetitionInfo, Breadcrumb-Symbol */
+:where(.tourney-spa-root,.tourney-bs) .card-lightgoldenrod{ border-color: #EEDD82 !important; }
+:where(.tourney-spa-root,.tourney-bs) .card-header-lightgoldenrod{ background-color: #EEDD82 !important; color: #212529; }
+:where(.tourney-spa-root,.tourney-bs) .badge-lightgoldenrod{ background-color: #EEDD82 !important; color: #212529 !important; }
+
+/* Stage-Seiten: Blau wie card-header-hero (#336699) als einzige Akzentfarbe, neutrale Card-Header, red3 nur für destruktive Aktionen */
+:where(.tourney-spa-root,.tourney-bs) .text-hero{ color: #336699 !important; }
+:where(.tourney-spa-root,.tourney-bs) .stage-tabs .nav-link{ color: #336699; }
+:where(.tourney-spa-root,.tourney-bs) .stage-tabs .nav-link:hover{ color: #264d73; }
+:where(.tourney-spa-root,.tourney-bs) .stage-tabs .nav-link.active{ color: #336699; font-weight: 700; border-top: 3px solid #336699; }
+:where(.tourney-spa-root,.tourney-bs) .card-header-neutral{ background-color: #e9ecef !important; color: #111418; border-bottom: 1px solid #ced4da; }
+:where(.tourney-spa-root,.tourney-bs) .btn-hero-primary{ --bs-btn-color: #fff; --bs-btn-bg: #336699; --bs-btn-border-color: #336699; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #264d73; --bs-btn-hover-border-color: #264d73; --bs-btn-active-color: #fff; --bs-btn-active-bg: #1f3f5e; --bs-btn-active-border-color: #1f3f5e; --bs-btn-disabled-color: #fff; --bs-btn-disabled-bg: #336699; --bs-btn-disabled-border-color: #336699; }
+:where(.tourney-spa-root,.tourney-bs) .btn-outline-hero{ --bs-btn-color: #336699; --bs-btn-border-color: #336699; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #336699; --bs-btn-hover-border-color: #336699; --bs-btn-active-color: #fff; --bs-btn-active-bg: #264d73; --bs-btn-active-border-color: #264d73; --bs-btn-disabled-color: #336699; --bs-btn-disabled-border-color: #336699; }
+:where(.tourney-spa-root,.tourney-bs) .btn-red3{ --bs-btn-color: #fff; --bs-btn-bg: #CD0000; --bs-btn-border-color: #CD0000; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #a30000; --bs-btn-hover-border-color: #a30000; --bs-btn-active-color: #fff; --bs-btn-active-bg: #8b0000; --bs-btn-active-border-color: #8b0000; --bs-btn-disabled-color: #fff; --bs-btn-disabled-bg: #CD0000; --bs-btn-disabled-border-color: #CD0000; }
+:where(.tourney-spa-root,.tourney-bs) .stage-cfg-container .form-check-input:checked{ background-color: #336699; border-color: #336699; }
+:where(.tourney-spa-root,.tourney-bs) .stage-cfg-container .form-select:focus,:where(.tourney-spa-root,.tourney-bs) .stage-cfg-container .form-check-input:focus{ border-color: #336699; box-shadow: 0 0 0 .2rem rgba(51, 102, 153, .25); }
+:where(.tourney-spa-root,.tourney-bs) .accordion-neutral .accordion-button,:where(.tourney-spa-root,.tourney-bs) .accordion-neutral .accordion-button:not(.collapsed){ background-color: #e9ecef; color: #111418; box-shadow: inset 0 -1px 0 #ced4da; }
+:where(.tourney-spa-root,.tourney-bs) .accordion-neutral .accordion-button:focus{ box-shadow: inset 0 -1px 0 #ced4da, 0 0 0 .2rem rgba(51, 102, 153, .25); }
+:where(.tourney-spa-root,.tourney-bs) .accordion-neutral .accordion-button:not(.collapsed)::after{ filter: grayscale(1) brightness(.3); }
+
+/* Dialoge: dunkelgrauer Header mit weißem Titel; gleich breite Footer-Buttons (dlg-btns), Hauptaktion in Hero-Blau (btn-hero-primary) */
+:where(.tourney-spa-root,.tourney-bs) .modal .modal-header{ background-color: #495057 !important; color: #fff !important; border-bottom: 1px solid #343a40; }
+:where(.tourney-spa-root,.tourney-bs) .modal .modal-header .modal-title{ color: #fff !important; }
+:where(.tourney-spa-root,.tourney-bs) .modal .modal-header .btn-close{ filter: invert(1) grayscale(100%) brightness(200%); }
+:where(.tourney-spa-root,.tourney-bs) .dlg-btns{ display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .5rem; }
+:where(.tourney-spa-root,.tourney-bs) .dlg-btns > .btn{ min-width: 6rem; }
+
+/* Hallenplan (comps/HallPlan.scala.html): Bild bzw. leere Fläche mit Tischmarken; Positionen in Prozent */
+:where(.tourney-spa-root,.tourney-bs) .hall-plan{ position: relative; width: 100%; border: 1px solid #ced4da; border-radius: .5rem; overflow: hidden; background-color: #f8f9fa; user-select: none; }
+:where(.tourney-spa-root,.tourney-bs) .hall-plan > img{ display: block; width: 100%; height: auto; pointer-events: none; }
+:where(.tourney-spa-root,.tourney-bs) .hall-plan-blank{ background-image: linear-gradient(#e9ecef 1px, transparent 1px), linear-gradient(90deg, #e9ecef 1px, transparent 1px); background-size: 24px 24px; }
+:where(.tourney-spa-root,.tourney-bs) .hall-table{ position: absolute; transform: translate(-50%, -50%); min-width: 2rem; padding: .15rem .4rem; border-radius: .4rem; background-color: #336699; color: #fff; font-weight: 700; font-size: .85rem; line-height: 1.3; text-align: center; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); white-space: nowrap; }
+:where(.tourney-spa-root,.tourney-bs) .hall-plan-edit{ cursor: crosshair; touch-action: none; }
+:where(.tourney-spa-root,.tourney-bs) .hall-plan-edit .hall-table{ cursor: grab; }
+:where(.tourney-spa-root,.tourney-bs) .hall-plan-edit .hall-table.dragging{ cursor: grabbing; background-color: #CD0000; }
